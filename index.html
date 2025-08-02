@@ -1,0 +1,111 @@
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h1>Calculator catch-you-later</h1>
+
+    <p id="add"></p>
+    <p id="sub"></p>
+    <p id="mul"></p>
+    <p id="div"></p>
+
+    <p>
+        The numbers 
+        <input type="text" id="inAdd1" readonly>
+        + 
+        <input type="text" id="inAdd2" readonly>
+        = 
+        <input type="text" id="inAddResult" readonly>
+    </p>
+
+    <p>
+        The numbers 
+        <input type="text" id="inSub1" readonly>
+        - 
+        <input type="text" id="inSub2" readonly>
+        = 
+        <input type="text" id="inSubResult" readonly>
+    </p>
+
+    <p>
+        The numbers 
+        <input type="text" id="inMul1" readonly>
+        × 
+        <input type="text" id="inMul2" readonly>
+        = 
+        <input type="text" id="inMulResult" readonly>
+    </p>
+
+    <p>
+        The numbers 
+        <input type="text" id="inDiv1" readonly>
+        ÷ 
+        <input type="text" id="inDiv2" readonly>
+        = 
+        <input type="text" id="inDivResult" readonly>
+    </p>
+
+    <h1 id="head1"></h1>
+    <p id="para1"></p>
+
+    <script>
+        var num1 = 60;
+        var num2 = 45;
+        var add = num1 + num2;
+        var sub = num1 - num2;
+        var mul = num1 * num2;
+        var div = num1 / num2;
+
+        document.getElementById("add").innerHTML = "The numbers " + num1 + " + " + num2 + " = " + add;
+        document.getElementById("sub").innerHTML = "The numbers " + num1 + " - " + num2 + " = " + sub;
+        document.getElementById("mul").innerHTML = "The numbers " + num1 + " × " + num2 + " = " + mul;
+        document.getElementById("div").innerHTML = "The numbers " + num1 + " ÷ " + num2 + " = " + div.toFixed(4);
+
+        document.getElementById("inAdd1").placeholder = num1;
+        document.getElementById("inAdd2").placeholder = num2;
+        document.getElementById("inAddResult").placeholder = add;
+
+        document.getElementById("inSub1").placeholder = num1;
+        document.getElementById("inSub2").placeholder = num2;
+        document.getElementById("inSubResult").placeholder = sub;
+
+        document.getElementById("inMul1").placeholder = num1;
+        document.getElementById("inMul2").placeholder = num2;
+        document.getElementById("inMulResult").placeholder = mul;
+
+        document.getElementById("inDiv1").placeholder = num1;
+        document.getElementById("inDiv2").placeholder = num2;
+        document.getElementById("inDivResult").placeholder = div.toFixed(4);
+
+        // Headline and paragraph text
+        document.getElementById("head1").innerHTML = "How calculator works!";
+        document.getElementById("para1").innerHTML = "This calculator works when someone inputs two numbers in the cide to be added, subtracted, multiplied and divided. Then the answer shows at the end of the sum answered by AI.";
+    </script>
+    <p id="para2"></p>
+    <h2 id="head2"></h2>
+    <h2 id="head3"></h2>
+    <h2 id="head4"></h2>
+    <h2 id="head5"></h2>
+    <h2 id="head6"></h2>
+    <h2 id="head7"></h2>
+    <h2 id="head8"></h2>
+    <h2 id="head9"></h2>
+    <h2 id="head10"></h2>
+    <h2 id="head10.1"></h2>
+    <script>
+    // Paragraph and BOLD exit
+    document.getElementById("para2").innerHTML = "Hope you enjoyed viewing my JavaScript project!";
+    document.getElementById("head2").innerHTML = "EMMA";
+    document.getElementById("head3").innerHTML = "EMMA";
+    document.getElementById("head4").innerHTML = "EMMA";
+    document.getElementById("head5").innerHTML = "EMMA";
+    document.getElementById("head6").innerHTML = "EMMA";
+    document.getElementById("head7").innerHTML = "EMMA";
+    document.getElementById("head8").innerHTML = "EMMA";
+    document.getElementById("head9").innerHTML = "EMMA";
+    document.getElementById("head10").innerHTML = "EMMA";
+    document.getElementById("head10.1").innerHTML = "EMMA";
+    </script>
+</body>
+</html>
